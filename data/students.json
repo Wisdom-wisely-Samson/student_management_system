@@ -1,0 +1,20 @@
+[
+    {
+        "student_id": 1,
+        "name": "Wisdom",
+        "age": 21,
+        "course": "Software Development"
+    },
+    {
+        "student_id": 2,
+        "name": "Wisley",
+        "age": 19,
+        "course": "AI and Machine Learning"
+    },
+    {
+        "student_id": 4,
+        "name": "Giden Gide",
+        "age": 20,
+        "course": "Data Analysis"
+    }
+]
